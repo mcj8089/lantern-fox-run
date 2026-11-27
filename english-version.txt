@@ -1,0 +1,27 @@
+Lantern Fox Run — Game Info (English)
+=====================================
+
+Title:
+Lantern Fox Run — Carry the Festival Embers Through the Snow
+
+Category:
+Casual (Arcade · Action · Endless Runner · Run-and-Gun · Mythology · 2D · Single-player · Browser · Free)
+
+TAGS:
+Casual, Arcade, Action, Endless Runner, Run-and-Gun, Jump and Shoot, Mythology, 2D, Single-player, High Score, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Keyboard Controls, Touch Controls
+
+Short Description:
+Lantern Fox Run is a kitsune night-runner arcade game. The matsuri is over and the fires have gone out — you are the shrine fox carrying the last warm coals on your back, and every yōkai in the snow wants them. The fox runs on its own; you decide when to leap a rolling snow boulder and when to hurl an ember at a wolf, a rōnin or a crow. Distance is the prize. Free in your browser, no download.
+
+How to Play:
+The matsuri is over and the fires have gone out. You are the shrine fox with the last warm coals on your back, and the road home is snow, torii gates and hungry shadows all the way to the pass. The fox runs on its own — you never steer it, you only decide when to leap and when to throw. That's the whole input: two buttons.
+
+Jump clears what cannot be shot. A rolling snow boulder or a spear of black ice comes at you head-on, and the only answer is Space (or Up, W, a tap on the left half of the screen, or the Jump button). Miss the jump and you eat the hit. Throwing fire is the other button — X, J, K, Shift, a tap on the right half, or the Fire button — and it sends one of your carried embers at whatever is closing in. Wolves, lantern imps, crows, rōnin, and at the end the oni if you have enough fire in reserve.
+
+The catch is the ammo economy. Every shot costs fire you were carrying home, so your pouch is also your health bar. Fortune coins pay a little, spirit lanterns pay hugely, and ember pouches hand back ten more shots. If you let the pouch run dry, the yōkai keep coming and you have nothing left but jumps. That's why grabbing a pouch mid-chaos is as important as dodging.
+
+Five named stretches of road, each with its own creatures, weather and colour grade. Snow wolves stir under the torii at the village gate. Bone rōnin patrol Lantern Street, where boulders come rolling out of the dark. Frost crows take the air over the shrine woods. Ice teeth grow along the frozen bridge in the blizzard. And at the oni pass, something much bigger wakes up to walk you back. Each zone is a new set of silhouettes and threat timings.
+
+Three hits and the run is over. A hit also costs you points and breaks your streak, so dodging pays better than shooting blind. Chain four banishments to stoke your multiplier up to x3. If the night goes badly, the village lends you one more lantern — a single revive per run carries you on with one life and ten fresh embers. Then the settlement card counts distance, score, banishments and coins, and draws a share card with your nickname and a real QR code so the run can go back out into the village.
+
+The world is an original hand-painted night scene: five parallax layers, moonlit snow, drifting lantern light, blizzard and ember weather. The fox is real sprite animation — it breathes, squashes on landing, and leaves a fire trail behind it. Audio is fully synthesized, with its own mute switches that remember your choice. English and Chinese, mobile touch plus desktop keyboard, landscape locked. Free, no install, no login. Carry the light home.

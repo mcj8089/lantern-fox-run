@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Lantern Fox Run — Free Night Runner Game</title>
+  <meta name="description" content="Run a kitsune messenger through a snowbound festival village, hurl embers at yōkai and carry the lantern light as far as the night allows. Free to play in any browser.">
+  <meta name="theme-color" content="#0b1024">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/webp" href="assets/images/lantern.webp">
+  <link rel="canonical" href="https://pipygames.com/games/lantern-fox-run/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PipyGames">
+  <meta property="og:title" content="Lantern Fox Run — Free Night Runner Game">
+  <meta property="og:description" content="Carry the festival embers through a snowbound village. Jump, hurl fire, banish yōkai.">
+  <meta property="og:image" content="https://pipygames.com/games/lantern-fox-run/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="A lantern-bearing fox sprinting through a snowy Japanese festival village at night.">
+  <meta property="og:url" content="https://pipygames.com/games/lantern-fox-run/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lantern Fox Run — Free Night Runner Game">
+  <meta name="twitter:description" content="Carry the festival embers through a snowbound village. Jump, hurl fire, banish yōkai.">
+  <meta name="twitter:image" content="https://pipygames.com/games/lantern-fox-run/assets/images/og-cover.jpg">
+
+  <link rel="preload" as="image" href="assets/images/bg-sky.webp">
+  <link rel="preload" as="image" href="assets/images/fox-run-1.webp">
+  <link rel="preload" as="font" href="assets/fonts/Baloo2-800.ttf" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- 公共 SDK 配置必须先于 SDK 本体执行：托管版加载时会读 window.SDK_CONFIG。 -->
+  <script src="./src/sdk/sdk.config.js"></script>
+  <!-- 线上 SDK。加载失败（离线单文件 / 断网）时由 boot.js 回落到随包 sdk/pipysdk.js。 -->
+  <script src="https://pipygames.com/sdk/pipysdk.min.js" data-app-id="lantern-fox-run" data-app-name="Lantern Fox Run"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="stage-layer" aria-hidden="true">
+      <canvas id="stage"></canvas>
+    </div>
+
+    <div id="ui-layer">
+      <main id="screens" class="screens"></main>
+      <div id="overlay-root" class="overlay-root"></div>
+      <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+    </div>
+
+    <div id="loader" class="loader" role="status" aria-live="polite">
+      <div class="loader-inner">
+        <div class="loader-lantern">
+          <span class="ll-frame"></span>
+          <span class="ll-glow"></span>
+          <span class="ll-flame"></span>
+        </div>
+        <h1 class="loader-title">Lantern Fox Run</h1>
+        <p class="loader-sub">Carry the festival embers through the snow</p>
+        <div class="loader-fuse"><span id="loader-bar"></span></div>
+        <p id="loader-label" class="loader-label">Lighting the lanterns…</p>
+        <div class="loader-paws" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+
+    <noscript>
+      <div class="noscript">
+        <p>Lantern Fox Run needs JavaScript. Please enable it to start the night run.</p>
+      </div>
+    </noscript>
+  </div>
+
+  <!-- 普通脚本而非 module：module 在 file:// 下会被 CORS 拦掉，离线单文件就跑不起来了。 -->
+  <script src="./src/game/boot.js"></script>
+</body>
+</html>
